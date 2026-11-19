@@ -51,7 +51,7 @@ touch /var/log/sysaudit_daemon.log
 chown -R auditmanager:delegatedmanagers /course_project/audit/
 chown auditmanager:delegatedmanagers /var/log/sysaudit_daemon.log
 chmod 750 /course_project/audit/
-chmod 640 /var/log/sysaudit_daemon.log
+chmod 662 /var/log/sysaudit_daemon.log
 
 # Add the invoking user
 

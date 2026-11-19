@@ -11,6 +11,7 @@ E_CEILING=5
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DEFAULT_CONFIG="${SCRIPT_DIR}/../config/sysaudit.cfg"
 CONFIG_FILE="${CONFIG_FILE:-$DEFAULT_CONFIG}"
+LOG_FILE="/var/log/sysaudit_daemon.log"
 
 get_timestamp() {
   date '+%Y-%m-%d %H:%M:%S'
